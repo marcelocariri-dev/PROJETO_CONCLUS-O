@@ -1,0 +1,21 @@
+.Container-nav{
+    padding: 70px 0;
+    margin: 0%;
+    padding-top: 0%;
+    padding-bottom: 0;
+ 
+    
+}
+.navbar{
+background-color: #9370DB;
+}
+#logo{
+width: 65px;
+}
+.custom-input{
+width: 35px;
+margin: 0;
+}
+#navbarSair{
+justify-content: left;
+}

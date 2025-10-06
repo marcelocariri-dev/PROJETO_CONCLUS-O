@@ -1,0 +1,16 @@
+.container{
+margin-top: 30px;
+padding: 1rem;
+
+
+}
+.form{
+    max-width: 300px; /* Ajuste a largura máxima desejada */
+    margin: 0 auto; /* Centralize o formulário horizontalmente */
+    margin-top: 50px;
+  
+}
+button{
+    padding-top: 25pxs;
+margin-bottom: 25px;
+}

@@ -1,0 +1,12 @@
+html, body{
+  height: 100%;
+
+  }
+
+body{
+font-family: Helvetica;
+color: white;
+min-height: 100vh; /* Garante que o conteúdo ocupe pelo menos toda a altura da viewport */
+margin: 0;
+
+}
